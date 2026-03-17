@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JwtAuthPractice.Api", "JwtAuthPractice.Api\JwtAuthPractice.Api.csproj", "{62591422-402E-4020-A886-B771D21738C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JwtAuthPractice.Business", "JwtAuthPractice.Bussiness\JwtAuthPractice.Business.csproj", "{CB792852-A30F-40F1-BF80-D1CF80AAD87A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JwtAuthPractice.Data", "JwtAuthPractice.Data\JwtAuthPractice.Data.csproj", "{73728C9C-90E2-4692-A92E-6149D23A9608}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JwtAuthPractice.Dto", "JwtAuthPractice.Dto\JwtAuthPractice.Dto.csproj", "{11650862-447F-4F00-B1D2-AF50936DFD8F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62591422-402E-4020-A886-B771D21738C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62591422-402E-4020-A886-B771D21738C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62591422-402E-4020-A886-B771D21738C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62591422-402E-4020-A886-B771D21738C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB792852-A30F-40F1-BF80-D1CF80AAD87A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB792852-A30F-40F1-BF80-D1CF80AAD87A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB792852-A30F-40F1-BF80-D1CF80AAD87A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB792852-A30F-40F1-BF80-D1CF80AAD87A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73728C9C-90E2-4692-A92E-6149D23A9608}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73728C9C-90E2-4692-A92E-6149D23A9608}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73728C9C-90E2-4692-A92E-6149D23A9608}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73728C9C-90E2-4692-A92E-6149D23A9608}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11650862-447F-4F00-B1D2-AF50936DFD8F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11650862-447F-4F00-B1D2-AF50936DFD8F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11650862-447F-4F00-B1D2-AF50936DFD8F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11650862-447F-4F00-B1D2-AF50936DFD8F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12E57B42-0BEC-4ADA-856A-AFD4FE7E59C7}
+	EndGlobalSection
+EndGlobal
